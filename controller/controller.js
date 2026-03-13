@@ -1,7 +1,7 @@
 const express = require('express');
 const router = express.Router();
 
-// Rota /usuario: lista JSON com id, nome, rg
+
 router.get('/usuario', (req, res) => {
   const usuarios = [
     { id: 1, nome: 'Carlos', rg: '1234567' },
@@ -10,13 +10,13 @@ router.get('/usuario', (req, res) => {
   res.json(usuarios);
 });
 
-// Rota /site: texto com duas linhas
+
 router.get('/site', (req, res) => {
   res.type('text/plain');
   res.send('Bem-vindo ao servidor Node.js\nEste é um exemplo de rota simples.');
 });
 
-// Rota /calculo<valor>: valor elevado ao quadrado
+ 
 router.get('/calculo/:valor', (req, res) => {
   const valor = parseInt(req.params.valor);
   const resultado = valor * valor;
